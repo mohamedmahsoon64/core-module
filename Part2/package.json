@@ -1,0 +1,10 @@
+{
+  "name": "node-assignment",
+  "version": "1.0.0",
+  "description": "Node.js CRUD Assignment",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "node --watch api.js"
+  }
+}
